@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>icon_show.ico</ApplicationIcon>
+    
+    <!-- Informações da Versão -->
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    
+    <!-- Informações do Produto -->
+    <Company>Seu Nome ou Empresa</Company>
+    <Product>TaskBar Toggle</Product>
+    <Description>Utilitário para alternar rapidamente o auto-hide da barra de tarefas do Windows 11</Description>
+    <Copyright>Copyright © 2025</Copyright>
+    
+    <!-- Metadados adicionais -->
+    <Authors>Seu Nome</Authors>
+    <PackageProjectUrl>https://github.com/seu-usuario/TaskBarToggle</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/seu-usuario/TaskBarToggle</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="icon_show.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="icon_hide.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
